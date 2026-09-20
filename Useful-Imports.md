@@ -71,3 +71,7 @@ now.strftime("%Y-%m-%d %H:%M:%S")
 tomorrow = today + timedelta(days=1)
 next_week = today + timedelta(weeks=1)
 ```
+
+---
+
+**← [Built-in Functions](Built-in-Functions)** | **[Slicing](Slicing) →**

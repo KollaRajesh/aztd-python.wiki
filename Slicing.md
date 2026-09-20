@@ -39,3 +39,7 @@ s[6:]                     # 'world'
 s[-5:]                    # 'world'
 s[::-1]                   # 'dlrow olleh'
 ```
+
+---
+
+**← [Useful Imports](Useful-Imports)** | **[Home](Home) →**

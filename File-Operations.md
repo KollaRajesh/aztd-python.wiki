@@ -78,3 +78,7 @@ with open("data.csv", "w", newline="") as f:
     writer.writerow(["Name", "Age"])
     writer.writerow(["Alice", 30])
 ```
+
+---
+
+**← [Classes and OOP](Classes-and-OOP)** | **[Error Handling](Error-Handling) →**

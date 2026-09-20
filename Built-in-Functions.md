@@ -113,3 +113,7 @@ s.isdigit()               # False
 s.isalpha()               # False
 s.isalnum()               # False
 ```
+
+---
+
+**← [Common Patterns](Common-Patterns)** | **[Useful Imports](Useful-Imports) →**

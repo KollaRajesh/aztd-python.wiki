@@ -65,3 +65,7 @@ evens = list(filter(lambda x: x % 2 == 0, numbers))
 data = [(2, 'b'), (1, 'a'), (3, 'c')]
 sorted(data, key=lambda x: x[0])
 ```
+
+---
+
+**← [Control Flow](Control-Flow)** | **[Classes and OOP](Classes-and-OOP) →**

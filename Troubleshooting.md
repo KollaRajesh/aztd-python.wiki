@@ -92,3 +92,7 @@ pip install -r requirements.txt
 ## Still Having Issues?
 
 Check notebook's **Resources** section (at end) for topic-specific links and tutorials.
+
+---
+
+**← [Setup](Setup)** | **[Contributing](Contributing) →**

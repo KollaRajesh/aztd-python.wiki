@@ -101,3 +101,7 @@ git push origin add/topic-name
 ## Questions?
 
 Check existing notebooks for examples and style.
+
+---
+
+**← [Troubleshooting](Troubleshooting)** | **[Data Types](Data-Types) →**

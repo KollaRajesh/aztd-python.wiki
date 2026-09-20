@@ -54,3 +54,7 @@ if age < 0:
 | `FileNotFoundError` | File doesn't exist | Check file path |
 | `SyntaxError` | Code syntax wrong | Check for typos, colons, indentation |
 | `IndentationError` | Wrong indentation | Use 4 spaces consistently |
+
+---
+
+**← [File Operations](File-Operations)** | **[Common Patterns](Common-Patterns) →**

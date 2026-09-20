@@ -54,3 +54,13 @@ Both are compatible. UV is written in Rust and faster.
 - GitHub: https://github.com/KollaRajesh/aztd-python
 - License: MIT
 - Status: All 25+ notebooks tested and working
+
+---
+
+## Navigation
+
+**Getting Started**
+- [Setup](Setup) → Next: [Troubleshooting](Troubleshooting)
+
+**Python Cheat Sheets**
+- [Data Types](Data-Types) → [Control Flow](Control-Flow) → [Functions](Functions) → [Classes and OOP](Classes-and-OOP) → [File Operations](File-Operations) → [Error Handling](Error-Handling) → [Common Patterns](Common-Patterns) → [Built-in Functions](Built-in-Functions) → [Useful Imports](Useful-Imports) → [Slicing](Slicing)

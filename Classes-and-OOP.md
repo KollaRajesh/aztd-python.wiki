@@ -81,3 +81,7 @@ class Counter:
 Counter.increment()
 Counter.is_positive(-5)
 ```
+
+---
+
+**← [Functions](Functions)** | **[File Operations](File-Operations) →**

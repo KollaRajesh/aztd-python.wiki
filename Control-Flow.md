@@ -69,3 +69,7 @@ not x                     # Negation
 x in [1, 2, 3]            # True if x is 1, 2, or 3
 x not in [1, 2, 3]        # Opposite
 ```
+
+---
+
+**← [Data Types](Data-Types)** | **[Functions](Functions) →**

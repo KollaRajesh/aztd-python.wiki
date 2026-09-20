@@ -75,3 +75,7 @@ Open any notebook and check:
 - Run in first cell: `import pandas, numpy, sqlalchemy, flask, fastapi`
 
 If wrong kernel: Click kernel name → Select `.venv` → Restart
+
+---
+
+**← [Home](Home)** | **[Troubleshooting](Troubleshooting) →**
