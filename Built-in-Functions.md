@@ -114,6 +114,11 @@ s.isalpha()               # False
 s.isalnum()               # False
 ```
 
+</details>
+
 ---
 
-**← [Common Patterns](Common-Patterns)** | **[Useful Imports](Useful-Imports) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← Common Patterns](Common-Patterns)</span>
+  <span>[Useful Imports →](Useful-Imports)</span>
+</div>

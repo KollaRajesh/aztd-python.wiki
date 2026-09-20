@@ -57,10 +57,7 @@ Both are compatible. UV is written in Rust and faster.
 
 ---
 
-## Navigation
-
-**Getting Started**
-- [Setup](Setup) → Next: [Troubleshooting](Troubleshooting)
-
-**Python Cheat Sheets**
-- [Data Types](Data-Types) → [Control Flow](Control-Flow) → [Functions](Functions) → [Classes and OOP](Classes-and-OOP) → [File Operations](File-Operations) → [Error Handling](Error-Handling) → [Common Patterns](Common-Patterns) → [Built-in Functions](Built-in-Functions) → [Useful Imports](Useful-Imports) → [Slicing](Slicing)
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span></span>
+  <span>[Setup →](Setup)</span>
+</div>

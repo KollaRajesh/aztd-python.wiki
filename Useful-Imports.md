@@ -72,6 +72,11 @@ tomorrow = today + timedelta(days=1)
 next_week = today + timedelta(weeks=1)
 ```
 
+</details>
+
 ---
 
-**← [Built-in Functions](Built-in-Functions)** | **[Slicing](Slicing) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← Built-in Functions](Built-in-Functions)</span>
+  <span>[Slicing →](Slicing)</span>
+</div>

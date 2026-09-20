@@ -66,6 +66,11 @@ data = [(2, 'b'), (1, 'a'), (3, 'c')]
 sorted(data, key=lambda x: x[0])
 ```
 
+</details>
+
 ---
 
-**← [Control Flow](Control-Flow)** | **[Classes and OOP](Classes-and-OOP) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← Control Flow](Control-Flow)</span>
+  <span>[Classes and OOP →](Classes-and-OOP)</span>
+</div>

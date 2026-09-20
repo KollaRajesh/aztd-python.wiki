@@ -82,6 +82,11 @@ Counter.increment()
 Counter.is_positive(-5)
 ```
 
+</details>
+
 ---
 
-**← [Functions](Functions)** | **[File Operations](File-Operations) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← Functions](Functions)</span>
+  <span>[File Operations →](File-Operations)</span>
+</div>

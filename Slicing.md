@@ -42,4 +42,7 @@ s[::-1]                   # 'dlrow olleh'
 
 ---
 
-**← [Useful Imports](Useful-Imports)** | **[Home](Home) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← Useful Imports](Useful-Imports)</span>
+  <span>[Home →](Home)</span>
+</div>

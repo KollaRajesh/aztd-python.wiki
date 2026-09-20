@@ -94,6 +94,11 @@ for s in ["a", "b", "c"]:
     result += s
 ```
 
+</details>
+
 ---
 
-**← [Error Handling](Error-Handling)** | **[Built-in Functions](Built-in-Functions) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← Error Handling](Error-Handling)</span>
+  <span>[Built-in Functions →](Built-in-Functions)</span>
+</div>

@@ -172,6 +172,11 @@ for item in s:
     print(item)
 ```
 
+</details>
+
 ---
 
-**← [Contributing](Contributing)** | **[Control Flow](Control-Flow) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← Contributing](Contributing)</span>
+  <span>[Control Flow →](Control-Flow)</span>
+</div>

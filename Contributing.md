@@ -104,4 +104,7 @@ Check existing notebooks for examples and style.
 
 ---
 
-**← [Troubleshooting](Troubleshooting)** | **[Data Types](Data-Types) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← Troubleshooting](Troubleshooting)</span>
+  <span>[Data Types →](Data-Types)</span>
+</div>

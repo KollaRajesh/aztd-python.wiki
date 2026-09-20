@@ -55,6 +55,11 @@ if age < 0:
 | `SyntaxError` | Code syntax wrong | Check for typos, colons, indentation |
 | `IndentationError` | Wrong indentation | Use 4 spaces consistently |
 
+</details>
+
 ---
 
-**← [File Operations](File-Operations)** | **[Common Patterns](Common-Patterns) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← File Operations](File-Operations)</span>
+  <span>[Common Patterns →](Common-Patterns)</span>
+</div>

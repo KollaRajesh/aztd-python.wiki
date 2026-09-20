@@ -78,4 +78,7 @@ If wrong kernel: Click kernel name → Select `.venv` → Restart
 
 ---
 
-**← [Home](Home)** | **[Troubleshooting](Troubleshooting) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← Home](Home)</span>
+  <span>[Troubleshooting →](Troubleshooting)</span>
+</div>

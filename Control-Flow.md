@@ -70,6 +70,11 @@ x in [1, 2, 3]            # True if x is 1, 2, or 3
 x not in [1, 2, 3]        # Opposite
 ```
 
+</details>
+
 ---
 
-**← [Data Types](Data-Types)** | **[Functions](Functions) →**
+<div style="display: flex; justify-content: space-between; margin-top: 40px;">
+  <span>[← Data Types](Data-Types)</span>
+  <span>[Functions →](Functions)</span>
+</div>
