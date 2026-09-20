@@ -70,7 +70,5 @@ sorted(data, key=lambda x: x[0])
 
 ---
 
-<div style="display: flex; justify-content: space-between; margin-top: 40px;">
-  <span>[← Control Flow](Control-Flow)</span>
-  <span>[Classes and OOP →](Classes-and-OOP)</span>
-</div>
+| [← Control Flow](Control-Flow) | [Classes and OOP →](Classes-and-OOP) |
+|---|---:|

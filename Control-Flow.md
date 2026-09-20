@@ -74,7 +74,5 @@ x not in [1, 2, 3]        # Opposite
 
 ---
 
-<div style="display: flex; justify-content: space-between; margin-top: 40px;">
-  <span>[← Data Types](Data-Types)</span>
-  <span>[Functions →](Functions)</span>
-</div>
+| [← Data Types](Data-Types) | [Functions →](Functions) |
+|---|---:|

@@ -95,7 +95,5 @@ Check notebook's **Resources** section (at end) for topic-specific links and tut
 
 ---
 
-<div style="display: flex; justify-content: space-between; margin-top: 40px;">
-  <span>[← Setup](Setup)</span>
-  <span>[Contributing →](Contributing)</span>
-</div>
+| [← Setup](Setup) | [Contributing →](Contributing) |
+|---|---:|

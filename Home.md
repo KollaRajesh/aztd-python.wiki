@@ -57,7 +57,5 @@ Both are compatible. UV is written in Rust and faster.
 
 ---
 
-<div style="display: flex; justify-content: space-between; margin-top: 40px;">
-  <span></span>
-  <span>[Setup →](Setup)</span>
-</div>
+| | [Setup →](Setup) |
+|---|---:|

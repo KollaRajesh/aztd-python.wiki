@@ -59,7 +59,5 @@ if age < 0:
 
 ---
 
-<div style="display: flex; justify-content: space-between; margin-top: 40px;">
-  <span>[← File Operations](File-Operations)</span>
-  <span>[Common Patterns →](Common-Patterns)</span>
-</div>
+| [← File Operations](File-Operations) | [Common Patterns →](Common-Patterns) |
+|---|---:|

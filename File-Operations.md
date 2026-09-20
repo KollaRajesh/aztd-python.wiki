@@ -83,7 +83,5 @@ with open("data.csv", "w", newline="") as f:
 
 ---
 
-<div style="display: flex; justify-content: space-between; margin-top: 40px;">
-  <span>[← Classes and OOP](Classes-and-OOP)</span>
-  <span>[Error Handling →](Error-Handling)</span>
-</div>
+| [← Classes and OOP](Classes-and-OOP) | [Error Handling →](Error-Handling) |
+|---|---:|

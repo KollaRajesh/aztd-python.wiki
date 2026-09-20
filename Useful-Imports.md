@@ -76,7 +76,5 @@ next_week = today + timedelta(weeks=1)
 
 ---
 
-<div style="display: flex; justify-content: space-between; margin-top: 40px;">
-  <span>[← Built-in Functions](Built-in-Functions)</span>
-  <span>[Slicing →](Slicing)</span>
-</div>
+| [← Built-in Functions](Built-in-Functions) | [Slicing →](Slicing) |
+|---|---:|

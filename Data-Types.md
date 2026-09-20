@@ -176,7 +176,5 @@ for item in s:
 
 ---
 
-<div style="display: flex; justify-content: space-between; margin-top: 40px;">
-  <span>[← Contributing](Contributing)</span>
-  <span>[Control Flow →](Control-Flow)</span>
-</div>
+| [← Contributing](Contributing) | [Control Flow →](Control-Flow) |
+|---|---:|
