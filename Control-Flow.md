@@ -1,3 +1,6 @@
+| [← Data Types](Data-Types) | [Functions →](Functions) |
+|---|---:|
+
 # Control Flow
 
 Quick reference for conditions and loops.

@@ -1,3 +1,6 @@
+| [← File Operations](File-Operations) | [Common Patterns →](Common-Patterns) |
+|---|---:|
+
 # Error Handling
 
 Quick reference for exception handling.

@@ -1,3 +1,6 @@
+| [← Common Patterns](Common-Patterns) | [Useful Imports →](Useful-Imports) |
+|---|---:|
+
 # Built-in Functions
 
 Quick reference for Python's useful functions.

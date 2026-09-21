@@ -1,3 +1,6 @@
+| [← Setup](Setup) | [Contributing →](Contributing) |
+|---|---:|
+
 # Troubleshooting
 
 # Troubleshooting

@@ -1,3 +1,6 @@
+| [← Functions](Functions) | [File Operations →](File-Operations) |
+|---|---:|
+
 # Classes and OOP
 
 Quick reference for object-oriented programming.

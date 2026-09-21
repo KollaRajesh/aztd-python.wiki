@@ -1,3 +1,6 @@
+| | [Setup →](Setup) |
+|---|---:|
+
 # AZTD Python Wiki
 
 Comprehensive Python learning hub with 25+ executable Jupyter notebooks.
@@ -59,3 +62,5 @@ Both are compatible. UV is written in Rust and faster.
 
 | | [Setup →](Setup) |
 |---|---:|
+
+**[Back to Home](Home)**

@@ -1,3 +1,6 @@
+| [← Error Handling](Error-Handling) | [Built-in Functions →](Built-in-Functions) |
+|---|---:|
+
 # Common Patterns
 
 Useful patterns for everyday coding.

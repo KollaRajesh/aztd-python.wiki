@@ -1,3 +1,6 @@
+| [← Troubleshooting](Troubleshooting) | [Data Types →](Data-Types) |
+|---|---:|
+
 # Contributing
 
 # Contributing

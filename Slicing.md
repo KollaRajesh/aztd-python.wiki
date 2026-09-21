@@ -1,3 +1,6 @@
+| [← Useful Imports](Useful-Imports) | [Home →](Home) |
+|---|---:|
+
 # Slicing Cheat Sheet
 
 Quick reference for slicing lists, strings, and sequences.

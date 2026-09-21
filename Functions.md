@@ -1,3 +1,6 @@
+| [← Control Flow](Control-Flow) | [Classes and OOP →](Classes-and-OOP) |
+|---|---:|
+
 # Functions
 
 Quick reference for defining and using functions.

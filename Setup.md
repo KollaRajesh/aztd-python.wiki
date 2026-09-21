@@ -1,3 +1,6 @@
+| [← Home](Home) | [Troubleshooting →](Troubleshooting) |
+|---|---:|
+
 # Setup
 
 # Setup

@@ -1,3 +1,6 @@
+| [← Classes and OOP](Classes-and-OOP) | [Error Handling →](Error-Handling) |
+|---|---:|
+
 # File Operations
 
 Quick reference for working with files.

@@ -1,3 +1,6 @@
+| [← Contributing](Contributing) | [Control Flow →](Control-Flow) |
+|---|---:|
+
 # Data Types
 
 Quick reference for Python data types.

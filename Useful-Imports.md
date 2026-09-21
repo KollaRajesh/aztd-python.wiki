@@ -1,3 +1,6 @@
+| [← Built-in Functions](Built-in-Functions) | [Slicing →](Slicing) |
+|---|---:|
+
 # Useful Imports
 
 Quick reference for commonly used modules.
